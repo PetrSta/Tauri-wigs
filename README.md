@@ -1,1 +1,1 @@
-# Wigs-for-tauri
+# TauriWigs
