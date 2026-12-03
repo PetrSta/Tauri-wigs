@@ -1,4 +1,0 @@
-1 -> Patrol Captain Gerdo and trash
-2 -> Talixae Flamewreath and trash
-3 -> Advisor Melandrus and trash
-Spy event seems to not work properly -> if spy if found it does not get announced

@@ -1,6 +1,0 @@
-1.0 -> Trash before Warlord Parjesh
-1.1 -> Warlord Parjesh
-2 -> Lady Hatecoil and trash
-3 -> Serpentrix and trash, toxic wound timer might be affected by the boss casting rampage
-4 -> King Deepbeard and trash, gaseous bubbles tracker is in cyrillic
-5 -> Wrath of Azshara and trash
